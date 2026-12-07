@@ -1,4 +1,4 @@
-# ✈️ AeroDelay — Predição de Atrasos e Cancelamentos de Voos
+# AeroDelay — Predição de Atrasos e Cancelamentos de Voos
 
 **Machine Learning aplicado à operação aérea | Python · BTS · NOAA**
 
